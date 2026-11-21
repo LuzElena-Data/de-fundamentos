@@ -15,7 +15,7 @@ parametros = {
     "latitude": "32.78",
     "longitude": "-96.80",
     "start_date": "2026-11-01",
-    "end_date": "2026-11-02",
+    "end_date": "2026-11-03",
     "hourly": "temperature_2m",
     "timezone": "UTC",
 }

@@ -20,7 +20,7 @@ parametros = {
     "facets[respondent][]": "ERCO",
     "facets[type][]": "D",
     "start": "2026-11-01T00",
-    "end": "2026-11-02T23",
+    "end": "2026-11-03T23",
     "sort[0][column]": "period",
     "sort[0][direction]": "asc",
 }
@@ -31,7 +31,7 @@ datos = respuesta.json()
 
 filas = datos["response"]["data"]
 print(len(filas))
-#print(filas[0])
+print(filas[0])
 print(type(filas[0]["value"]))
 
 
