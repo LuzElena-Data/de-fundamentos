@@ -41,3 +41,29 @@ def convertir(mwh, unidad="GWh"):
 
 print(convertir(45100))          # 45.1
 print(convertir(45100, "KWh"))   # 45100000
+
+def calcular():
+    total = 100
+    print("dentro:", total)
+
+calcular()
+
+x = 5
+
+def cambiar():
+    x = 99
+    print("dentro:", x)
+
+cambiar()
+print("fuera:", x)
+
+demandas = [41200, 40800, 43500, 45100, 44700]
+
+def promedio(lista):
+    total=0
+    for valor in lista:
+        total=total+valor
+    return total/len(lista)
+
+resultado = promedio(demandas)
+print(f"Demanda promedio: {resultado} MWh")
