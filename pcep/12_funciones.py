@@ -40,4 +40,4 @@ def convertir(mwh, unidad="GWh"):
         raise ValueError(f"Unidad no válida: {unidad}")
 
 print(convertir(45100))          # 45.1
-print(convertir(45100, "KWhg"))   # 45100000
+print(convertir(45100, "KWh"))   # 45100000
